@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  
+  --color-infra-bg: #f5f7fa;
+  --color-infra-card: #ffffff;
+  --color-infra-ink: #1a1f23;
+  --color-infra-muted: #64748b;
+  --color-infra-primary: #2563eb;
+  --color-infra-danger: #ef4444;
+  --color-infra-border: #e2e8f0;
+  --color-infra-success: #10b981;
+}
+
+@layer base {
+  body {
+    @apply bg-infra-bg text-infra-ink font-sans antialiased;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-infra-card border border-infra-border rounded-xl shadow-sm;
+  }
+  
+  .data-row {
+    @apply border-b border-infra-border transition-colors duration-150 cursor-pointer hover:bg-slate-50;
+  }
+  
+  .col-header {
+    @apply bg-slate-50/50 py-3.5 px-5 text-[12px] font-semibold text-infra-muted uppercase tracking-wider border-b border-infra-border;
+  }
+  
+  .status-pill {
+    @apply px-2 py-1 rounded-md text-[11px] font-bold uppercase tracking-tight;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Infracore",
+  "description": "Professional infrastructure asset management system for tracking devices, IP addresses, ports, and decommissioning workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
